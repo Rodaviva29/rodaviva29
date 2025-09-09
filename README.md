@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Artificial Intelligence**.
 
-- 📫 How to reach me **rodaviva29@gmail.com**.
+- 📫 How to reach me **rodaviva29@gmail.com** (or mail@chung-jf.me).
 
 - 🍋 Fun fact: **If your life gives you lemons please make me a lemonade!**
 
