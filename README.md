@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently building some cool tools and apps.
 
-- 🌱 I’m currently learning **Management and IA**.
+- 🌱 I’m currently learning **Management and AI**.
 
 - 📫 How to reach me **rodaviva29@gmail.com** (or mail@chung-jf.me).
 
