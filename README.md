@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Rodaviva</h1>
-<h3 align="center">I love to play Minecraft and Pokémon GO. If you wanna work with me you need to know that I'm addicted to automation and problem-solving.</h3>
+<h3 align="center">I play Minecraft and Pokémon GO. If you wanna work with me you need to know that I'm addicted to automation and problem-solving.</h3>
 
-- 🔭 I’m currently working on some cool integrations with Discord.
+- 🔭 I’m currently building some cool tools and apps.
 
-- 🌱 I’m currently learning **Artificial Intelligence**.
+- 🌱 I’m currently learning **Management and IA**.
 
 - 📫 How to reach me **rodaviva29@gmail.com** (or mail@chung-jf.me).
 
