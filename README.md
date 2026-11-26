@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Management and AI**.
 
-- 📫 How to reach me **rodaviva29@gmail.com** (or mail@chung-jf.me).
+- 📫 How to reach me joao@chung.pt.
 
 - 🍋 Fun fact: **If your life gives you lemons please make me a lemonade!**
 
