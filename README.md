@@ -1,7 +1,8 @@
 <h1 align="center">Hi 👋, I'm Rodaviva</h1>
-<h3 align="center">I play Minecraft and Pokémon GO. If you wanna work with me you need to know that I'm addicted to automation and problem-solving.</h3>
+<h3 align="center">If you wanna work with me you need to know that I'm addicted to automation and problem-solving.</h3>
 
 - 🔭 I’m currently building some cool tools and apps.
+- 🎲 In my free times, I play Minecraft and Pokémon GO.
 
 - 🌱 I’m currently learning **Management and AI**.
 
